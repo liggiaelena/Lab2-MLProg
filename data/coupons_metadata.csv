@@ -1,0 +1,7 @@
+coupon_code,discount_percent,description
+NONE,0,No discount / no coupon
+PROMO5,5,5% off
+PROMO10,10,10% off
+PROMO15,15,15% off
+PROMO20,20,20% off
+FREESHIP,0,Free shipping (discount handled separately)
